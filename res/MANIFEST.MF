@@ -1,0 +1,7 @@
+Manifest-Version: 1.0
+MIDlet-1: Minecraft rd-132211, /icon.png, com.mojang.rubydung.RubyDungMIDlet
+MIDlet-Name: Minecraft rd-132211
+MIDlet-Vendor: RubyDung Port
+MIDlet-Version: 1.0.0
+MicroEdition-Profile: MIDP-2.0
+MicroEdition-Configuration: CLDC-1.1
